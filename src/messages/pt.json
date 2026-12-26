@@ -222,7 +222,7 @@
   },
   "facilities": {
     "title": "Serviços e Comodidades",
-    "note": "Monsaraz é uma pequena vila viva, não um parque temático. Os serviços abaixo estão indicados apenas por tipo — enquanto guia independente e sem fins comerciais, não recomendamos estabelecimentos concretos. A disponibilidade muda com a época, por isso confirme sempre no local.",
+    "note": "Monsaraz é uma pequena vila viva, não um parque temático. Os serviços abaixo estão indicados apenas por tipo — enquanto guia independente, não recomendamos estabelecimentos concretos. A disponibilidade muda com a época, por isso confirme sempre no local.",
     "items": [
       {
         "title": "Casas de Banho (WC)",
@@ -267,7 +267,7 @@
     "subtitle": "Monsaraz é um monumento nacional habitado — uma vila onde as pessoas vivem, trabalham e dormem. Um punhado de cuidados faz a diferença para proteger o património e a qualidade de vida de quem cá mora.",
     "doTitle": "Faça",
     "dontTitle": "Evite",
-    "note": "Guia independente e sem fins lucrativos: as recomendações abaixo são de carácter geral e neutro. Regras específicas (drones, acesso, eventos) mudam — confirme sempre os avisos no local e a legislação em vigor.",
+    "note": "Guia independente: as recomendações abaixo são de carácter geral e neutro. Regras específicas (drones, acesso, eventos) mudam — confirme sempre os avisos no local e a legislação em vigor.",
     "dos": [
       {
         "title": "Ficar nos caminhos e acessos",
@@ -588,7 +588,7 @@
         "url": "https://darkskyalqueva.com"
       }
     ],
-    "disclaimer": "Este website é um guia educativo, independente e sem fins comerciais. Não temos qualquer ligação a — nem somos endossados por — entidades oficiais, empresas ou atrações. Os serviços indicados referem-se apenas a tipos de estabelecimento e podem mudar — confirme sempre com as fontes oficiais acima.",
+    "disclaimer": "Este website é um guia educativo, independente. Não temos qualquer ligação a — nem somos endossados por — entidades oficiais, empresas ou atrações. Os serviços indicados referem-se apenas a tipos de estabelecimento e podem mudar — confirme sempre com as fontes oficiais acima.",
     "photoCredit": "Todas as imagens exibidas neste site pertencem aos respetivos fotógrafos originais, que mantêm a sua propriedade e direitos de autor."
   },
   "privacy": {
@@ -605,7 +605,7 @@
       },
       {
         "heading": "3. Serviços de Terceiros",
-        "content": "Este website incorpora o Google Maps (para o mapa de localização) e utiliza o Google Analytics (apenas com o seu consentimento). Os dados meteorológicos são fornecidos pela Open-Meteo. Cada serviço funciona segundo a sua própria política de privacidade."
+        "content": "Este website incorpora o Google Maps (para o mapa de localização) e utiliza o Google Analytics (apenas com o seu consentimento). A ligação da meteorologia abre o sítio do Instituto Português do Mar e da Atmosfera (IPMA) quando selecionada. Cada serviço funciona segundo a sua própria política de privacidade."
       },
       {
         "heading": "4. Cookies",
@@ -627,7 +627,7 @@
       },
       {
         "heading": "2. Finalidade do Website",
-        "content": "Este é um guia do visitante independente, sem fins comerciais e de caráter educativo sobre o Castelo de Monsaraz e a vila amuralhada de Monsaraz. Não temos ligação a nenhuma entidade oficial, empresa ou atração e não vendemos bilhetes, visitas ou produtos."
+        "content": "Este é um guia do visitante independente e de caráter educativo sobre o Castelo de Monsaraz e a vila amuralhada de Monsaraz. Não temos ligação a nenhuma entidade oficial, empresa ou atração e não vendemos bilhetes, visitas ou produtos."
       },
       {
         "heading": "3. Exatidão da Informação",
@@ -691,7 +691,7 @@
   },
   "officialManagement": {
     "title": "Sobre Este Guia",
-    "text": "O Castelo de Monsaraz é um dos patrimónios mais preciosos do Alentejo português. Este guia independente e sem fins lucrativos foi escrito para dar a conhecer a sua história e ajudá-lo a visitá-lo bem preparado. Não vendemos nada e não recomendamos empresas concretas — apenas as fontes oficiais e públicas indicadas no fim da página."
+    "text": "O Castelo de Monsaraz é um dos patrimónios mais preciosos do Alentejo português. Este guia independente foi escrito para dar a conhecer a sua história e ajudá-lo a visitá-lo bem preparado. Não vendemos nada e não recomendamos empresas concretas — apenas as fontes oficiais e públicas indicadas no fim da página."
   },
   "visitGuide": {
     "heroTitle": "Visitar o Castelo de Monsaraz",

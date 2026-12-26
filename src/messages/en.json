@@ -222,7 +222,7 @@
   },
   "facilities": {
     "title": "Facilities & Everyday Services",
-    "note": "Monsaraz is a small living village, not a purpose-built attraction. The facilities below are listed by type only — as an independent, non-commercial guide we do not recommend specific businesses. Availability changes with the season, so always confirm locally.",
+    "note": "Monsaraz is a small living village, not a purpose-built attraction. The facilities below are listed by type only — as an independent guide we do not recommend specific businesses. Availability changes with the season, so always confirm locally.",
     "items": [
       {
         "title": "Public Toilets (WC)",
@@ -267,7 +267,7 @@
     "subtitle": "Monsaraz is a lived-in national monument — a village where people live, work and sleep. A handful of thoughtful habits goes a long way in protecting the heritage and the quality of life of those who call it home.",
     "doTitle": "Do",
     "dontTitle": "Avoid",
-    "note": "Independent, non-commercial guide: the recommendations below are general and neutral. Specific rules (drones, access, events) change — always check on-site notices and current legislation.",
+    "note": "Independent guide: the recommendations below are general and neutral. Specific rules (drones, access, events) change — always check on-site notices and current legislation.",
     "dos": [
       {
         "title": "Stay on the paths and access ways",
@@ -588,7 +588,7 @@
         "url": "https://darkskyalqueva.com"
       }
     ],
-    "disclaimer": "This website is an independent, non-commercial and educational guide. We have no affiliation with, and are not endorsed by, any official body, business or attraction. Facility and service information is given by type only and may change — always confirm with the official sources above.",
+    "disclaimer": "This website is an independent and educational guide. We have no affiliation with, and are not endorsed by, any official body, business or attraction. Facility and service information is given by type only and may change — always confirm with the official sources above.",
     "photoCredit": "All photos displayed on this website remain the property of their original photographers, who keep their ownership and copyright."
   },
   "privacy": {
@@ -605,7 +605,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "This website embeds Google Maps (for the location map) and uses Google Analytics (only with your consent). Weather data is provided by Open-Meteo. Each service operates under its own privacy policy and data-processing terms."
+        "content": "This website embeds Google Maps (for the location map) and uses Google Analytics (only with your consent). The forecast link opens the Portuguese Institute for Sea and Atmosphere (IPMA) website when selected. Each service operates under its own privacy policy and data-processing terms."
       },
       {
         "heading": "4. Cookies",
@@ -627,7 +627,7 @@
       },
       {
         "heading": "2. Purpose of the Website",
-        "content": "This is an independent, non-commercial, educational visitor guide to Monsaraz Castle and the walled village of Monsaraz. We have no affiliation with any official body, business or attraction and we do not sell tickets, tours or products."
+        "content": "This is an independent, educational visitor guide to Monsaraz Castle and the walled village of Monsaraz. We have no affiliation with any official body, business or attraction and we do not sell tickets, tours or products."
       },
       {
         "heading": "3. Accuracy of Information",
@@ -691,7 +691,7 @@
   },
   "officialManagement": {
     "title": "About This Guide",
-    "text": "Monsaraz Castle is one of the most precious historical sites of the Portuguese Alentejo. This independent, non-profit guide was written to share its history and to help you visit it well prepared. We do not sell anything and we do not recommend specific businesses — only the official and public sources listed at the bottom of the page."
+    "text": "Monsaraz Castle is one of the most precious historical sites of the Portuguese Alentejo. This independent guide was written to share its history and to help you visit it well prepared. We do not sell anything and we do not recommend specific businesses — only the official and public sources listed at the bottom of the page."
   },
   "visitGuide": {
     "heroTitle": "Visiting Monsaraz Castle",
