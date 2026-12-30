@@ -222,7 +222,7 @@
   },
   "facilities": {
     "title": "Serbícios i Cumidades",
-    "note": "Monsaraz ye ua pequeinha bila biba, nun un parque temático. Ls serbícios ambaixo stán andicados solo por tipo — cumo guia andependiente i sin fins comerciales, nun recomendamos stablecimientos cuncretos. La çponibelidade muda cula eipoca, por esso cunfirme sempre ne l lugar.",
+    "note": "Monsaraz ye ua pequeinha bila biba, nun un parque temático. Ls serbícios ambaixo stán andicados solo por tipo. La çponibelidade muda cula eipoca, por esso cunfirme sempre ne l lugar. An alguns guias hai lhigaçones pa reserbar, se quiseres. Se reserbares por eilhas, podemos recebir ua comisson.",
     "items": [
       {
         "title": "Retretes (WC)",
@@ -267,7 +267,7 @@
     "subtitle": "Monsaraz ye un monumento nacional habitado — ua bila adonde las pessonas bíben, trabalhan i drumen. Uns poucos cuidadados fázen la defréncia para proteger l patrimonho i la culidade de bida de quien eiqui mora.",
     "doTitle": "Faga",
     "dontTitle": "Ebite",
-    "note": "Guia andependiente i sin fines comerciales: las recomendaçones ambaixo son de carátener giral i neutro. Regras specíficas (drones, acesso, eibentos) múdan — cunfirme siempre ls abisos ne l lugar i la legislaçon an bigor.",
+    "note": "Guia andependiente: las recomendaçones ambaixo son de carátener giral i neutro. Regras specíficas (drones, acesso, eibentos) múdan — cunfirme siempre ls abisos ne l lugar i la legislaçon an bigor.",
     "dos": [
       {
         "title": "Quedar ne ls caminos i acessos",
@@ -419,7 +419,7 @@
   },
   "reviews": {
     "title": "L Que Dízen ls Bejitantes",
-    "declaration": "Ls comentairos ambaixo son eisemplos repersentatibos de l tipo de oupenion que ls bisitantes partilhan subre l castielho; son resume eiditoriales, nun citaçones lhiterales. La classeficaçon média arriba ye la andicada pul Google Maps. Este sítio andependiente nun ten lhigaçon a nanhun negócio ó antidade oufecial.",
+    "declaration": "Ls comentairos ambaixo son eisemplos repersentatibos de l tipo de oupenion que ls bisitantes partilhan subre l castielho; son resume eiditoriales, nun citaçones lhiterales. La classeficaçon média arriba ye la andicada pul Google Maps. Nun representamos operadores nin antidades oufeciales. Ne l mapa hai ua lhigaçon pa la Klook. Se quiseres reserbar por eilha, podemos recebir ua comisson.",
     "moreReviews": "Ber Mais Comentairos ne l Google Maps",
     "items": [
       {
@@ -588,7 +588,7 @@
         "url": "https://darkskyalqueva.com"
       }
     ],
-    "disclaimer": "Este sítio ye un guia eiducatibo, andependiente i sin fins comerciales. Nun tenemos qualquiera lhigaçon a — nin somos adossados por — antidades oufeciales, empresas ó atraçones. Ls serbícios andicados refíren-se solo a tipos de stablecimiento i puoden mudar — cunfirme siempre culas fuontes oufeciales arriba.",
+    "disclaimer": "Este guia de grátiz i andependiente dá anformaçon subre l Castielho de Monsaraz i la bila amuralhada. Nun representamos operadores nin antidades oufeciales. Ne l mapa hai ua lhigaçon pa la Klook. Se quiseres reserbar por eilha, podemos recebir ua comisson. Ls serbícios andicados refíren-se solo a tipos de stablecimiento i puoden mudar — cunfirme siempre culas fuontes oufeciales arriba.",
     "photoCredit": "Todas las eimaiges apersentadas neste sítio pertencen als sous outones de las fotos, que cunserban la sue porpiedade i dreitos d'outor."
   },
   "privacy": {
@@ -605,7 +605,7 @@
       },
       {
         "heading": "3. Serbícios de Terceiros",
-        "content": "Este sítio ancorpora l Google Maps (pa l mapa de lhocalizaçon) i outeliza l Google Analytics (solo cul sou cunsentimiento). La ligaçon de la meteorologie abre l sítio de l IPMA. Cada serbício funciona segundu la sue própia política de priebacidade."
+        "content": "Este sítio ancorpora l Google Maps (pa l mapa de lhocalizaçon) i outeliza l Google Analytics (solo cul sou cunsentimiento). La ligaçon de la meteorologie abre l sítio de l IPMA. Cada serbício funciona segundu la sue própia política de priebacidade. Al carregar na lhigaçon de afiliado bas pul redirecionamiento pa la Klook. La Klook puode recebir los identificadores de la referência, l IP i dados de l nabegador i outelizar cookies de terceiros pa atribuiçon sigundo la sue política. Podemos recebir ua comisson. Reservas i pagamentos son fuora de l sítio."
       },
       {
         "heading": "4. Cookies",
@@ -627,7 +627,7 @@
       },
       {
         "heading": "2. Finalidade de l Sítio",
-        "content": "Este ye un guia de l bejitante andependiente, sin fins comerciales i de caráter eiducatibo subre l Castielho de Monsaraz i la bila amuralhada de Monsaraz. Nun tenemos lhigaçon a nanhue antidade oufecial, ampresa ó atraçon i nun benemos bilhetes, bejitas ó perdutos."
+        "content": "Este guia de grátiz i andependiente dá anformaçon subre l Castielho de Monsaraz i la bila amuralhada. Nun representamos operadores nin antidades oufeciales. An alguns guias hai lhigaçones pa reserbar, se quiseres. Se reserbares por eilhas, podemos recebir ua comisson. Nun benemos diretamente bilhetes, bejitas nin perdutos. Nun garantimos précios, lhugares nin acesso."
       },
       {
         "heading": "3. Eisatidon de la Anformaçon",
@@ -664,7 +664,7 @@
     },
     "marketing": {
       "title": "Cookies de Marketing",
-      "description": "Este sítio nun amostra publicidade, pul que nun outeliza cookies de marketing.",
+      "description": "L guia nun instala cookies de marketing. La Klook puode outelizar cookies al seguir la lhigaçon patrocinada.",
       "items": [
         {
           "name": "Cookies de publicidade i monitorizaçon",
@@ -691,7 +691,7 @@
   },
   "officialManagement": {
     "title": "Subre Este Guia",
-    "text": "L Castielho de Monsaraz ye un de ls patrimonhos mais preciosos de l Alentejo pertués. Este guia andependiente i sin fines comerciales fui screbido pa dar a coincer la sue stória i ajudar a besitá-lo bien preparado. Nun benemos nada i nun recomendamos ampresas cuncretas — solo las fuontes oufeciales i públicas andicadas ne l fin de la páigina."
+    "text": "L Castielho de Monsaraz ye un de ls patrimonhos mais preciosos de l Alentejo pertués. Este guia de grátiz i andependiente fui screbido pa dar a coincer la sue stória i ajudar a besitá-lo bien preparado. An alguns guias hai lhigaçones pa reserbar, se quiseres. Se reserbares por eilhas, podemos recebir ua comisson. Nun benemos diretamente bilhetes, bejitas nin perdutos. Nun garantimos précios, lhugares nin acesso. Mira las fuontes oufeciales i públicas ne l fin de la páigina."
   },
   "visitGuide": {
     "heroTitle": "Besitar l Castielho de Monsaraz",

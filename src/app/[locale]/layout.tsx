@@ -247,9 +247,9 @@ export default async function LocaleLayout({
                 function applyConsent() {
                   try {
                     var prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-                    if (prefs.analytics) {
+                    if (prefs.analytics === true) {
                       initGtag(true);
-                    } else if (window.gtag) {
+                    } else if (window.__gaLoaded && window.gtag) {
                       initGtag(false);
                     }
                   } catch (e) {}

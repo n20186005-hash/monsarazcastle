@@ -9,7 +9,7 @@ const brandByLocale: Record<string, string> = {
   mwl: 'Castielho de Monsaraz',
 };
 
-export default function Footer() {
+export default function Footer({mapGuide=false}: {mapGuide?:boolean}) {
   const t = useTranslations('footer');
   const locale = useLocale();
   const messages = useMessages() as any;
@@ -58,7 +58,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex flex-wrap gap-4 text-sm mt-4 sm:mt-0">
-            <a href={`${prefix}/explore`} style={{ color: 'var(--text-secondary)' }} className="hover:underline">{t('explore')}</a>
+            {(!mapGuide || locale==='en') && <a href={`${prefix}/explore`} style={{ color: 'var(--text-secondary)' }} className="hover:underline">{t('explore')}</a>}
             <a href={`${prefix}/privacy-policy`} style={{ color: 'var(--text-secondary)' }} className="hover:underline">
               {t('privacy')}
             </a>

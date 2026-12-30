@@ -222,7 +222,7 @@
   },
   "facilities": {
     "title": "Facilities & Everyday Services",
-    "note": "Monsaraz is a small living village, not a purpose-built attraction. The facilities below are listed by type only — as an independent guide we do not recommend specific businesses. Availability changes with the season, so always confirm locally.",
+    "note": "Monsaraz is a small living village, not a purpose-built attraction. The facilities below are listed by type. Availability changes with the season, so always confirm locally. Some guides include optional booking links. We may earn a commission if you book through them.",
     "items": [
       {
         "title": "Public Toilets (WC)",
@@ -419,7 +419,7 @@
   },
   "reviews": {
     "title": "What Visitors Say",
-    "declaration": "The comments below are representative examples of the kind of visitor feedback people share about the castle; they are editorial summaries, not verbatim quotes. The average rating shown above is the rating reported by Google Maps. This independent website is not affiliated with any business or official body.",
+    "declaration": "The comments below are representative examples of the kind of visitor feedback people share about the castle; they are editorial summaries, not verbatim quotes. The average rating shown above is the rating reported by Google Maps. We do not represent any operator or public authority. The map includes an optional Klook link. We may earn a commission on bookings.",
     "moreReviews": "Read More Reviews on Google Maps",
     "items": [
       {
@@ -588,7 +588,7 @@
         "url": "https://darkskyalqueva.com"
       }
     ],
-    "disclaimer": "This website is an independent and educational guide. We have no affiliation with, and are not endorsed by, any official body, business or attraction. Facility and service information is given by type only and may change — always confirm with the official sources above.",
+    "disclaimer": "This free, independent guide covers Monsaraz Castle and the walled village. We do not represent any operator or public authority. The map includes an optional Klook link. We may earn a commission on bookings. Facility and service information is given by type only and may change — always confirm with the official sources above.",
     "photoCredit": "All photos displayed on this website remain the property of their original photographers, who keep their ownership and copyright."
   },
   "privacy": {
@@ -605,7 +605,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "This website embeds Google Maps (for the location map) and uses Google Analytics (only with your consent). The forecast link opens the Portuguese Institute for Sea and Atmosphere (IPMA) website when selected. Each service operates under its own privacy policy and data-processing terms."
+        "content": "This website embeds Google Maps (for the location map) and uses Google Analytics (only with your consent). The forecast link opens the Portuguese Institute for Sea and Atmosphere (IPMA) website when selected. Each service operates under its own privacy policy and data-processing terms. The Klook link opens a third-party site through an affiliate redirect. After a click, Klook may receive referral identifiers, your IP address and browser information and use third-party cookies for attribution under its own policy. This guide may earn a commission. Bookings and payments take place externally."
       },
       {
         "heading": "4. Cookies",
@@ -627,7 +627,7 @@
       },
       {
         "heading": "2. Purpose of the Website",
-        "content": "This is an independent, educational visitor guide to Monsaraz Castle and the walled village of Monsaraz. We have no affiliation with any official body, business or attraction and we do not sell tickets, tours or products."
+        "content": "This free, independent guide covers Monsaraz Castle and the walled village. We do not represent any operator or public authority. Some guides include optional booking links. We may earn a commission if you book through them. We do not sell tickets, tours or products directly or guarantee prices, availability or access."
       },
       {
         "heading": "3. Accuracy of Information",
@@ -664,7 +664,7 @@
     },
     "marketing": {
       "title": "Marketing Cookies",
-      "description": "This website does not display advertising, so no marketing cookies are used.",
+      "description": "The guide sets no marketing cookies. Klook may use cookies after you follow a sponsored link.",
       "items": [
         {
           "name": "Advertising & tracking cookies",
@@ -691,7 +691,7 @@
   },
   "officialManagement": {
     "title": "About This Guide",
-    "text": "Monsaraz Castle is one of the most precious historical sites of the Portuguese Alentejo. This independent guide was written to share its history and to help you visit it well prepared. We do not sell anything and we do not recommend specific businesses — only the official and public sources listed at the bottom of the page."
+    "text": "Monsaraz Castle is one of the most precious historical sites of the Portuguese Alentejo. This free, independent guide was written to share its history and to help you visit it well prepared. Some guides include optional booking links. We may earn a commission if you book through them. We do not sell tickets, tours or products directly or guarantee prices, availability or access. See the official and public sources at the foot of this page."
   },
   "visitGuide": {
     "heroTitle": "Visiting Monsaraz Castle",

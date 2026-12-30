@@ -74,6 +74,16 @@ function PrivacyContent() {
               <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                 {section.content}
               </p>
+              {section.content.includes('Klook') && (
+                <a
+                  href="https://www.klook.com/en-US/policy/"
+                  hrefLang="en-US"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-flex min-h-12 items-center underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4"
+                >
+                  Klook · {t('title')}
+                </a>
+              )}
             </div>
           ))}
         </div>

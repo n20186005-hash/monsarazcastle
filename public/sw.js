@@ -30,6 +30,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Keep the itinerary independent of the home page fallback.
+  if (/^\/(?:(?:pt|en|zh|mwl)\/)?monsaraz-travel-map(?:\/|\.html|\/index\.html)?$/.test(url.pathname)) return;
+
   // App shell: network-first, offline fallback to the default-locale home page.
   if (request.mode === 'navigate') {
     event.respondWith(

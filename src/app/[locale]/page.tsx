@@ -37,6 +37,11 @@ export default async function HomePage({
         <Hero />
         <Intro />
         <ExploreSection locale={locale} />
+        <div className="mx-auto max-w-5xl px-5 py-6">
+          <a className="block rounded-xl p-5 text-lg font-bold underline" style={{background:'var(--bg-tertiary)'}} href={'/'+locale+'/monsaraz-travel-map'}>
+            {locale==='zh'?'蒙萨拉什旅行地图 · 五条路线':locale==='mwl'?'Mapa de Monsaraz · Cinco caminhos':locale==='pt'?'Mapa de Monsaraz · Cinco roteiros':'Monsaraz travel map · Five routes'} →
+          </a>
+        </div>
         <BasicInfo />
         <HoursSection />
         <TicketsSection />

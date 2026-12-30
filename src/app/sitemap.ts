@@ -58,5 +58,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // here. Do not advertise redirected URLs as independently indexed translations.
   sitemap.push({url:`${baseUrl}/en/explore`,lastModified:new Date('2026-11-11'),changeFrequency:'monthly',priority:0.8});
   for (const entry of entries) sitemap.push({url:`${baseUrl}/en/explore/${entry.slug}`,lastModified:new Date('2026-11-11'),changeFrequency:'monthly',priority:0.65});
+  const mapUrl = (locale:string) => baseUrl + '/' + locale + '/monsaraz-travel-map';
+  const languages = {pt:mapUrl('pt'),en:mapUrl('en'),zh:mapUrl('zh'),mwl:mapUrl('mwl'),'x-default':mapUrl('pt')};
+  for (const locale of locales) sitemap.push({url:mapUrl(locale),alternates:{languages}});
   return sitemap;
 }
